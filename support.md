@@ -6,7 +6,7 @@ permalink: /support/
 
 # サポート
 
-[ebi.apps.support@gmail.com](mailto:ebi.apps.support@gmail.com)
+[ebi.apps.support@gmail.com](mailto:ebi.apps.support@gmail.com?subject=%E3%80%90Pomograph%E3%80%91)
 
 端末・OS、アプリのバージョン、発生した画面と操作を添えてご連絡ください。パスワードや認証メールのリンクは送らないでください。
 
